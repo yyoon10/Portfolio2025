@@ -18,18 +18,18 @@ body {
     font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-feature-settings: "cv11";
     color: var(--body);
-    line-height: 1.5;
+    line-height: 1.45;
     letter-spacing: -0.003em;
     -webkit-font-smoothing: antialiased;
 }
 b { font-weight: 600; color: var(--ink); }
 
 /* ---- header ---- */
-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 14px; }
+header { display: flex; justify-content: space-between; align-items: last baseline; padding-bottom: 14px; }
 h1 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 2.75rem; line-height: 1.05; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink); }
 h1 span { display: block; }
 .role { margin-top: 9px; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
-.about { margin-top: 10px; max-width: 115mm; font-size: 1rem; color: var(--body); }
+.about { margin-top: 10px; white-space: nowrap; font-size: 1rem; color: var(--body); }
 .contact { padding-top: 2px; font-size: 0.92rem; color: var(--body); }
 .contact li { display: flex; gap: 9px; line-height: 1.75; }
 .contact i { width: 13px; font-size: 0.82rem; font-weight: 600; color: var(--muted); }
@@ -76,7 +76,7 @@ h3 { grid-area: title; }
 .org { color: inherit; }
 .org + .meta::before { content: "\00a0\00b7\00a0"; }
 .entry .stack { grid-area: stack; }
-.awards .entry + .entry { margin-top: 12px; }
+.awards .entry + .entry { margin-top: 9px; }
 .awards .entry ul { margin-left: 0; padding-left: 11px; border-left: 1px solid var(--rule); margin-top: 5px; }
 
 /* one-line rows: awards without detail, education */
@@ -89,3 +89,12 @@ h3 { grid-area: title; }
 .skills dt { color: var(--muted); }
 
 .skills, .education { break-inside: avoid; }
+/* activities as one-line entries (org · position), like the education list */
+.activities .org-head { display: flex; align-items: baseline; gap: 9px; }
+.activities .position { margin-top: 0; font-weight: 400; color: var(--muted); }
+.activities .org-block + .org-block { margin-top: 4px; }
+/* certificates / languages: the heading sits in the date column, so each is one line */
+section.skills { display: grid; grid-template-columns: var(--col) 1fr; align-items: baseline; }
+section.skills h2 { margin-bottom: 0; }
+section.skills dl { display: block; }
+section.skills dt { display: none; }

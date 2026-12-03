@@ -21,7 +21,7 @@ window.PROJECTS = [
     {
         "slug": "fund-ops",
         "shortTitle": "Fund Ops Platform",
-        "title": "Fund Ops Automation Platform",
+        "title": "Unified Fund Operations Platform",
         "category": "professional",
         "org": "Dawon Asset Management",
         "date": "2026.08 &ndash; 11",
@@ -35,16 +35,11 @@ window.PROJECTS = [
             "images/projects/fund-ops/07.jpg",
             "images/projects/fund-ops/05.jpg"
         ],
-        "summary": "Built a web system that automates the fund operations team&rsquo;s daily workflows across 33 funds, from data collection to trade instructions.",
+        "summary": "Designed and developed a unified platform automating fund operations across 33 funds.",
         "features": [
-            "<strong>Role</strong> Workflow analysis and planning, data pipelines, AWS infrastructure, web UX/UI design and development, deployment and operations",
-            "<strong>Action</strong> Automated daily fund accounting records, bond orders, REPO trades, and compliance work, including auto-generated trade instructions and Excel files",
-            "<strong>Action</strong> Built a pipeline that ingests daily custodian and back-office files, validates each row, and quarantines invalid rows with the failure reason",
-            "<strong>Action</strong> Automated regulatory limit checks under Korea&rsquo;s Capital Markets Act, flagging near-breaches and breaches before trading",
-            "<strong>Impact</strong> Halved each operator&rsquo;s daily routine work (2 hr &rarr; 1 hr); adopted for daily use by 8 managers",
-            "<strong>Impact</strong> Consolidated individually managed files into one shared real-time view, enabling team cross-checks and reducing the risk of errors",
-            "<strong>Impact</strong> Migrated 50K+ spreadsheet formulas into the system, correcting numerical errors in the legacy workbooks",
-            "<strong>Lesson</strong> Automation depends less on technology than on deciding <em>what the system handles and where human judgment remains</em>, a boundary defined together with the portfolio managers"
+            "<strong>Context</strong> Critical fund operations ran on fragmented, formula-heavy spreadsheets, creating operational inefficiencies and exposing funding calculations to errors",
+            "<strong>Action</strong> Defined transformation priorities with fund managers, redesigned fragmented operational workflows, and led the end-to-end implementation of a unified platform across 33 funds",
+            "<strong>Impact</strong> Reduced daily manual workload by 50% for 8 fund managers overseeing $450M AUM and $900M in daily repo funding; standardized 50K+ legacy formulas and fixed existing calculation errors"
         ],
         "links": [],
         "tags": [
@@ -73,10 +68,9 @@ window.PROJECTS = [
         ],
         "summary": "Planned and built six AI agents that automate article production, reducing quality variance across reporters.",
         "features": [
-            "<strong>Role</strong> Planning, data pipelines, agent design and development, web UX/UI",
-            "<strong>Action</strong> Decomposed the newsroom workflow into six agents: topic recommendation, research, drafting in each reporter&rsquo;s style, headlines and subheads, copy review, and article recommendation by reader gender and age",
-            "<strong>Action</strong> Orchestrated the agents as a LangGraph multi-agent workflow, applying prompt engineering and few-shot examples for consistent outputs",
-            "<strong>Impact</strong> The drafting agent&rsquo;s architecture was adopted as the core of a government press-release agent, contributing to the contract win"
+            "<strong>Context</strong> Article quality varied by reporter, and every article repeated the same manual steps from research to copy review",
+            "<strong>Action</strong> Decomposed the newsroom workflow into six LangGraph agents (topic recommendation, research, drafting, headlines, copy review, and reader-targeted recommendation), using few-shot prompting to keep article quality consistent while preserving each reporter&rsquo;s voice",
+            "<strong>Impact</strong> Drafting agent adopted as the core of a government press-release agent, helping secure the contract"
         ],
         "links": [
             {
@@ -104,11 +98,9 @@ window.PROJECTS = [
         "gallery": [],
         "summary": "Rebuilt 25 years of KOSPI and KOSDAQ data (300M rows) into a database and pipeline for backtesting an equity private fund&rsquo;s factor strategies.",
         "features": [
-            "<strong>Role</strong> Data pipeline and database, factor scoring, backtesting and performance analysis, dashboards",
-            "<strong>Action</strong> Normalized and standardized the data and loaded it into MySQL through a Python ETL pipeline",
-            "<strong>Action</strong> Implemented factor scoring and quintile backtests in SQL, validating factors with beta-neutral long&ndash;short returns and IC across 1, 3, and 6 month rebalancing",
-            "<strong>Impact</strong> Reduced backtest runtime by 80% and delivered dashboard reports to support factor selection",
-            "<strong>Impact</strong> Top factor group returned 22.1% annualized, about three times the KOSPI; contributed to the live fund strategy (fund return since inception: +83% as of May 2026)"
+            "<strong>Context</strong> An equity private fund needed a systematic approach to evaluating factor hypotheses and identifying investment opportunities across 25 years of KOSPI and KOSDAQ data",
+            "<strong>Action</strong> Established a scalable research framework integrating 300M rows of market and financial data, validating factor hypotheses through quintile backtests, beta-neutral long&ndash;short returns, and information coefficients",
+            "<strong>Impact</strong> Reduced backtesting runtime by 80%, accelerating investment research and portfolio rebalancing analysis; identified a top-performing factor group with a 22.1% annualized backtested return"
         ],
         "links": [],
         "tags": [
@@ -126,20 +118,18 @@ window.PROJECTS = [
     {
         "slug": "rider-safety",
         "shortTitle": "Rider Safety AI",
-        "title": "Injury Risk Prediction for Delivery Riders",
+        "title": "Injury Claim Guidance for Delivery Riders",
         "category": "competitions",
         "org": "2024 Outstanding Undergraduate Research Award, CAU AI Humanities",
         "date": "2024.08",
         "team": "Team of 2",
         "thumb": "images/projects/rider-safety/poster.jpg",
         "gallery": [],
-        "summary": "Planned an AI service that predicts injury severity and guides delivery riders through injury claims; only about 1 in 10 riders in an accident is compensated.",
+        "summary": "Planned an AI service that predicts injury severity and guides delivery riders through injury claims; only about 10% of injured riders are compensated.",
         "features": [
-            "<strong>Role</strong> Service planning, data collection and preprocessing, EDA, ML modeling, ChatGPT API claim alerts",
-            "<strong>Action</strong> Collected 14,944 Seoul motorcycle accident records (2021&ndash;2023) and ran EDA by time, district, road type, and traffic violation",
-            "<strong>Action</strong> Benchmarked seven tuned ML models, selected XGBoost, and identified the main risk factors from feature importance",
-            "<strong>Action</strong> Integrated the predicted severity into a ChatGPT prompt that texts the rider the required documents, how to find a designated hospital, and the claim steps",
-            "<strong>Impact</strong> Achieved 96.5% accuracy and a 0.96 F1-score; received the Outstanding Research Award"
+            "<strong>Context</strong> Despite rising workplace accidents among delivery riders, only around 10% of injured workers received compensation",
+            "<strong>Action</strong> Developed an AI-assisted claims guidance solution combining injury severity prediction from 14,944 accident records with personalized compensation guidance generated by an LLM",
+            "<strong>Impact</strong> Achieved 96.5% injury severity prediction accuracy (F1: 0.96), demonstrating the feasibility of AI-assisted claims guidance"
         ],
         "links": [
             {
@@ -183,11 +173,9 @@ window.PROJECTS = [
         ],
         "summary": "Engineered unstandardized cars.com listing fields into model-ready features and analyzed US used-car price drivers for a Kaggle datathon.",
         "features": [
-            "<strong>Role</strong> Problem definition, EDA, preprocessing and feature engineering, insight analysis",
-            "<strong>Action</strong> Standardized engine, transmission, and color data into horsepower, displacement, transmission type, and color-combination features",
-            "<strong>Action</strong> Built an AutoGluon stacking ensemble (RF, LightGBM, XGBoost, CatBoost, and others) to predict price",
-            "<strong>Action</strong> Identified mileage, model, and release year as the core price drivers with EDA and statistical tests, and found a price premium on 1990s retro cars",
-            "<strong>Impact</strong> Improved prediction performance by 20% and won the Grand Prize"
+            "<strong>Context</strong> Inconsistent listing data and multiple pricing variables complicated accurate vehicle valuation in the US used car market",
+            "<strong>Action</strong> Identified key pricing drivers through exploratory analysis and statistical testing, transformed unstructured listing attributes into predictive features, and developed an ensemble pricing model",
+            "<strong>Impact</strong> Improved prediction performance by 20% and identified key factors influencing vehicle valuation"
         ],
         "links": [
             {
@@ -219,11 +207,9 @@ window.PROJECTS = [
         ],
         "summary": "Planned an all-in-one app covering prevention, filing, approval, and rehabilitation to increase uptake of industrial injury insurance.",
         "features": [
-            "<strong>Role</strong> Service planning, public data collection and preprocessing, web crawling, ML modeling, ChatGPT API review summaries",
-            "<strong>Action</strong> Geocoded designated hospitals and vocational rehab centers and plotted them on a map",
-            "<strong>Action</strong> Crawled Kakao Map hospital reviews with Selenium and summarized the latest with the ChatGPT API",
-            "<strong>Action</strong> Trained an ML model on 107,180 accident records to predict the most likely accident type from age, industry, and tenure",
-            "<strong>Impact</strong> Delivered a working prototype and app design; received an Honorable Mention"
+            "<strong>Context</strong> Complex claims procedures and fragmented information across healthcare and rehabilitation services created barriers to industrial injury compensation",
+            "<strong>Action</strong> Mapped the injured worker&rsquo;s journey, identified service gaps from prevention to rehabilitation, and designed an integrated solution combining hospital navigation, AI-powered review summaries, and accident prediction based on 107K+ records",
+            "<strong>Impact</strong> Delivered a functional prototype consolidating injury prevention, claims navigation, and rehabilitation support into a single user journey"
         ],
         "links": [
             {
@@ -266,11 +252,9 @@ window.PROJECTS = [
         ],
         "summary": "Traced how the bitcoin ransom from the 2017 WannaCry attack (200,000+ computers, 150 countries) was laundered and cashed out, using on-chain transaction records.",
         "features": [
-            "<strong>Role</strong> Tracing scope definition, on-chain fund-flow analysis, laundering-method analysis",
-            "<strong>Action</strong> Clustered the version 1.0 and 2.0 ransom addresses in Chainalysis Reactor and followed their outgoing transactions",
-            "<strong>Action</strong> Traced funds through ShapeShift and Changelly into Monero, and followed the remainder as it was split across several exchanges and P2P trades",
-            "<strong>Action</strong> Structured the laundering process into four stages: chain-hopping, conversion to Monero, splitting into small amounts, and cash-out through low-KYC exchanges",
-            "<strong>Impact</strong> Mapped the conversion of approx. 4.7 BTC (1.0) and 52 BTC (2.0) into Monero; placed 3rd"
+            "<strong>Context</strong> Cross-platform transactions and privacy-enhancing cryptocurrencies complicated the investigation of illicit financial flows linked to the WannaCry ransomware incident",
+            "<strong>Action</strong> Conducted blockchain transaction analysis using wallet clustering and cross-platform tracing to reconstruct fragmented financial flows",
+            "<strong>Impact</strong> Traced 52 BTC and broke the laundering process into four stages"
         ],
         "links": [
             {
@@ -296,11 +280,9 @@ window.PROJECTS = [
         "gallery": [],
         "summary": "Proposed a federated learning framework that scales differential privacy (DP) noise per feature by SHAP importance, replacing uniform noise that degrades accuracy.",
         "features": [
-            "<strong>Role</strong> Research direction and hypothesis, noise-allocation design, MNIST experiments and analysis",
-            "<strong>Action</strong> Measured feature importance with SHAP, assigning less noise to important features and more to unimportant ones",
-            "<strong>Action</strong> Distributed noise with continuous mapping functions (exponential, reciprocal, sigmoid) while holding total noise energy fixed, preserving the DP guarantee",
-            "<strong>Action</strong> Added zero-valued fake features to absorb noise in place of real ones, and analyzed the privacy&ndash;performance tradeoff on MNIST",
-            "<strong>Impact</strong> Outperformed a prior adaptive DP method (Talaei, 2024) under the same DP guarantee; won the Grand Prize"
+            "<strong>Context</strong> Conventional differential privacy methods applied uniform noise across features, creating a trade-off between data privacy and model performance",
+            "<strong>Action</strong> Initiated the team&rsquo;s research direction and formulated a feature-aware privacy mechanism, leveraging SHAP importance scores to optimize noise allocation in federated learning",
+            "<strong>Impact</strong> Outperformed an existing adaptive method under equivalent privacy guarantees"
         ],
         "links": [
             {
@@ -398,55 +380,46 @@ window.PROJECTS = [
    change; dates, tags, links, and images are shared with the English entry. */
 window.PROJECTS_KO = {
     "fund-ops": {
-        "title": "펀드 운용 업무 자동화: 통합관리 시스템 구축",
+        "title": "펀드 통합 운용 플랫폼 기획·개발",
         "org": "다원자산운용(주) 자산운용본부",
-        "summary": "펀드운용팀의 일일 반복 업무를 데이터 수집부터 REPO·담보 계산, 컴플라이언스 점검, 운용지시서 생성까지 자동화하고, 팀이 실시간으로 함께 보고 검증하는 33개 펀드 통합관리 웹 시스템을 구축했습니다.",
+        "summary": "33개 펀드의 운용 업무를 통합·자동화한 웹 시스템을 구축하여, 펀드 운용팀의 반복적인 업무 흐름을 개선하고 채권 조달 및 펀드 운용 의사 결정을 고도화할 수 있도록 했습니다.",
         "features": [
-            "<strong>Role</strong> 업무 워크플로우 구조화 및 시스템 기획, 백오피스 데이터 파이프라인 및 AWS 인프라 구축, Web UX/UI 디자인 및 개발, 배포·운영",
-            "<strong>Action</strong> 자산 운용 업무의 워크플로우 구조화를 통해 일일 펀드 회계 처리 내역, 채권 주문, REPO 거래, 컴플라이언스 업무를 자동화하고 운용지시서·엑셀 파일 자동 생성 기능 구현",
-            "<strong>Action</strong> 수탁사·백오피스 일일 파일 자동 수집, 행 단위 검증, 오류 행 사유별 분리 및 재시도 파이프라인 구축으로 확인이 필요한 파일·행을 즉시 식별",
-            "<strong>Action</strong> 자본시장법 규제 한도 점검을 자동화해 운용역과 컴플라이언스가 동일한 실시간 화면을 보고, 매매 전 근접·위반 펀드를 사전 탐지",
-            "<strong>Impact</strong> 오전 수기 업무 자동화로 1인당 일일 업무 시간을 2시간 &rarr; 1시간으로 단축, 운용역 8명이 33개 펀드에 매일 사용",
-            "<strong>Impact</strong> 개인 파일 단위로 흩어진 업무를 팀 단위 실시간 공유로 통합해 상호 더블체크로 업무 실수 가능성을 낮추고, 매도 주문 실시간 표시로 운용역–운용지시 팀 간 협업 개선",
-            "<strong>Impact</strong> 수식 약 5만 개를 시스템으로 옮기며 기존 엑셀의 수치 오류를 수정하고, 인수인계와 신규 실무자의 업무 적응을 수월하게 개선",
-            "<strong>Lesson</strong> 자동화의 핵심은 기술보다 <em>어디까지 시스템에 맡기고 어디서 사람이 판단할지</em> 경계를 정하는 데 있음을 배움. 운용역의 업무 맥락을 먼저 이해하고 그 경계를 함께 정할 때, 시스템이 실제 업무에 자리 잡음"
+            "<strong>Context</strong> AUM 약 6,000억 원, 일평균 REPO 조달 1조 원 규모의 운용 환경에서 매일 아침 여러 파일에 분산된 수식 5만여 개로 조달 금액을 산출. 반복 계산과 검증에 시간과 에너지가 소모되고, 담당자별로 흩어진 계산 로직 탓에 인수인계도 어려운 구조",
+            "<strong>Action</strong> 백오피스 업무 흐름을 구조화하고, 정형화할 수 있는 반복 업무를 자동화 대상으로 선정. 데이터 수집, REPO·담보 계산, 매매 전 규제 점검, 운용지시서 생성까지 하나의 실시간 통합관리 시스템으로 기획 및 구현",
+            "<strong>Impact</strong> 운용역 8명의 일일 반복 업무 시간을 50% 줄여, 자금 조달 전략과 투자 판단 등 핵심 운용 업무에 집중할 수 있는 환경 마련",
+            "<strong>Impact</strong> 개별 파일에 흩어진 수식 5만여 개를 시스템으로 옮기며 기존 계산 오류를 바로잡고, 계산 기준 표준화와 담당자 의존도 완화로 운용 업무의 연속성 확보"
         ],
         "note": "&#8251; 이미지 속 데이터는 모두 가상 데이터이며, 실제 회사·펀드와 무관합니다."
     },
     "article-agent": {
         "title": "Newsroom Agent: 기사 생산 자동화 멀티 에이전트",
         "org": "(주)뤼튼테크놀로지스 AX팀",
-        "summary": "기자별 품질 편차를 줄이고 기사 작성을 효율화하기 위해, 기사 생산 전 과정을 자동화한 6개의 AI Agent를 기획 및 개발했습니다.",
+        "summary": "기자별 품질 편차를 줄이고 기사 작성을 효율화하기 위해, 기사 생산 전 과정을 자동화하는 AI 에이전트 6개를 기획·개발했습니다.",
         "features": [
-            "<strong>Role</strong> 기획, 웹 크롤링·API 기반 데이터 수집 파이프라인, Agent 설계 및 개발, Web UX/UI 개발",
-            "<strong>Action</strong> 기사 생산 과정의 워크플로우를 6개 에이전트 역할로 구조화하여 기획: 주제 생성, 리서치, 기자 문체를 학습한 초안 작성, 제목·부제 생성, 윤문, 독자 성별·연령별 기사 추천",
-            "<strong>Action</strong> LangGraph 기반 Multi-Agent Workflow를 설계하고, 출력 일관성을 위해 Prompt Engineering 및 Few-shot 적용",
-            "<strong>Impact</strong> 기사 초안 작성 에이전트 아키텍처가 정부기관 보도자료 작성 에이전트의 핵심 구조로 사용되어 계약 수주에 기여"
+            "<strong>Context</strong> 기자마다 기사 품질이 다르고, 주제 선정부터 윤문까지 같은 수작업이 기사마다 반복되는 구조",
+            "<strong>Action</strong> 기사 작성 과정을 주제 추천, 리서치, 초안 작성, 제목·부제, 윤문, 독자 맞춤 추천의 6개 에이전트로 나눠 LangGraph로 연결하고, Few-shot 프롬프트로 기자 고유의 문체는 살리면서 기사 품질을 균일하게 유지",
+            "<strong>Impact</strong> 초안 작성 에이전트 구조가 정부기관 보도자료 에이전트의 핵심 구조로 채택되어 계약 수주에 기여"
         ]
     },
     "quant-research": {
         "title": "주식형 사모펀드 팩터 리서치 및 백테스트 환경 구축",
         "org": "다원자산운용(주) 자산운용본부",
-        "summary": "KOSPI·KOSDAQ 25년의 시장 및 재무 데이터(약 3억 건)를 DB와 데이터 파이프라인으로 재구성해, 주식형 사모펀드의 팩터 전략을 검증하는 백테스트 환경을 구축했습니다.",
+        "summary": "KOSPI·KOSDAQ 25년치 시장·재무 데이터(약 3억 건)를 DB와 데이터 파이프라인으로 재구성해, 주식형 사모펀드의 팩터 전략을 검증하는 백테스트 환경을 구축했습니다.",
         "features": [
-            "<strong>Role</strong> 데이터 파이프라인 설계 및 DB 구축, 팩터 스코어링, 백테스트 및 성과 분석, 대시보드 시각화",
-            "<strong>Action</strong> 데이터 정규화 및 표준화, Python ETL을 통한 MySQL 분석 DB 구축",
-            "<strong>Action</strong> SQL 기반 팩터 스코어링, 5분위 백테스트 구현, 월·분기·반기 리밸런싱별 베타 중립 롱숏 수익률과 IC로 팩터 유효성 검증",
-            "<strong>Impact</strong> 백테스트 시간 80% 단축, 결과를 대시보드 리포트로 제공해 팩터 선정 판단 지원",
-            "<strong>Impact</strong> 팩터 상위 그룹의 연 수익률 22.1%로 KOSPI 대비 약 3배 성과를 확인하고, 실제 펀드 운용 전략에 기여 (해당 펀드 설정 이후 누적 +83%, 2026.05 기준)"
+            "<strong>Context</strong> 주식형 사모펀드의 전략 수립을 위해, 25년치 KOSPI·KOSDAQ 데이터로 팩터 가설을 반복 검증할 수 있는 환경이 필요한 상황",
+            "<strong>Action</strong> 시장·재무 데이터 약 3억 건을 재사용 가능한 리서치 파이프라인(Python ETL, MySQL)으로 재구성하고, 5분위 백테스트와 베타 중립 롱숏 수익률·IC로 팩터 검증",
+            "<strong>Impact</strong> 백테스트 시간을 80% 줄여 팩터 가설 검증과 펀드 리밸런싱을 더 빠르게 반복할 수 있게 하고, 상위 팩터 그룹의 백테스트 연 수익률 22.1% 확인"
         ],
         "note": "&#8251; 이미지 속 데이터는 모두 가상 데이터이며, 실제 회사·펀드와 무관합니다."
     },
     "rider-safety": {
         "title": "배달 라이더 사고 부상 예측 및 산재 신청 안내 서비스",
         "org": "제33회 중앙대학교 인공지능인문학 국내학술대회 연구우수상",
-        "summary": "배달 라이더 사고는 늘고 있지만 사고를 겪은 라이더 10명 중 1명만 산재 보상을 받는 문제를 해결하기 위해, 사고 시 상해 정도를 예측하고 산재 신청 절차를 안내하는 AI 서비스를 기획했습니다.",
+        "summary": "배달 라이더 사고는 늘고 있지만, 사고를 당한 라이더 10명 중 1명만 산재 보상을 받고 있습니다. 이 문제를 풀기 위해 상해 정도를 예측하고 산재 신청 절차를 안내하는 AI 서비스를 기획했습니다.",
         "features": [
-            "<strong>Role</strong> 문제 정의 및 서비스 기획, 사고 데이터 수집·전처리, EDA, ML 예측 모델링, ChatGPT API 기반 산재 안내 알림 구현",
-            "<strong>Action</strong> 서울시 이륜차 사고 14,944건(2021–2023) 수집, 연령·시간대 범주화, 시간대·지역·도로형태·법규위반별 EDA",
-            "<strong>Action</strong> ML 모델 7개를 튜닝하며 비교해 XGBoost를 최종 선정하고, Feature Importance로 주요 위험 요인 도출",
-            "<strong>Action</strong> 예측된 상해 정도를 ChatGPT 프롬프트에 연동해 필요 서류·지정 의료기관 찾는 법·행정 절차를 문자로 자동 안내",
-            "<strong>Impact</strong> 정확도 96.5%·F1-score 0.96 달성, 연구우수상 수상"
+            "<strong>Context</strong> 배달 라이더 사고가 늘고 있지만, 산재 보상을 받는 라이더는 10명 중 1명에 불과",
+            "<strong>Action</strong> 서울시 이륜차 사고 14,944건으로 상해 정도를 예측하는 XGBoost 모델을 개발하고, 예측 결과에 맞는 산재 신청 절차를 ChatGPT가 문자로 안내하도록 구현",
+            "<strong>Impact</strong> 상해 정도 예측 정확도 96.5%(F1 0.96) 달성"
         ]
     },
     "used-car-price": {
@@ -464,13 +437,11 @@ window.PROJECTS_KO = {
     "sanjae-mate": {
         "title": "산재메이트: 산재 신청 올인원 AI 서비스",
         "org": "안전한 데이터 활용 분야 특허 공모전, 장려상",
-        "summary": "복잡한 신청 절차와 병원·재활 정보 부족으로 산재보험 이용률이 낮은 문제를 해결하기 위해, 산재 예방부터 신청·승인·재활까지 한 곳에서 돕는 올인원 앱 서비스를 기획했습니다.",
+        "summary": "복잡한 신청 절차와 흩어진 병원·재활 정보 때문에 산재보험 이용률이 낮은 문제를 해결하기 위해, 예방부터 신청·승인·재활까지 한 곳에서 돕는 올인원 앱 서비스를 기획했습니다.",
         "features": [
-            "<strong>Role</strong> 문제 정의 및 서비스 기획, 공공 데이터 수집·전처리, 웹 크롤링, ML 예측 모델링, ChatGPT API 기반 리뷰 요약 구현",
-            "<strong>Action</strong> 산재 지정의료기관·직업재활기관 주소를 위경도로 변환해 지도 시각화",
-            "<strong>Action</strong> 카카오맵 병원 리뷰를 Selenium으로 크롤링하고 ChatGPT API로 최신 리뷰 요약",
-            "<strong>Action</strong> 사고재해 데이터 107,180건을 학습해 연령·업종·근속기간에 따라 발생 가능성이 높은 재해 유형을 예측하는 ML 모델 구축",
-            "<strong>Impact</strong> 서비스 프로토타입 및 앱 설계 완성, 특허 공모전 장려상 수상"
+            "<strong>Context</strong> 복잡한 신청 절차와 흩어진 병원·재활 정보로 산재보험 이용률이 낮은 상황",
+            "<strong>Action</strong> 산재 노동자의 여정을 예방부터 재활까지 정리하고, 단계별로 지정 병원 지도, ChatGPT 리뷰 요약, 사고재해 107,180건 기반 재해 유형 예측 모델을 구현",
+            "<strong>Impact</strong> 예방·신청·재활 지원을 하나의 앱에 담은 프로토타입 완성"
         ]
     },
     "onchain-tracing": {

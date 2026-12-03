@@ -1095,7 +1095,7 @@ body {
     border-top: 1px solid var(--hairline);
 }
 
-/* optional one-paragraph summary above the Role / Action / Impact list */
+/* optional one-paragraph summary above the Context / Action / Impact list */
 .project-detail-summary {
     max-width: 62ch;
     margin: 22px 0 0;
@@ -1144,7 +1144,7 @@ img.project-detail-image { cursor: zoom-in; }
     padding-top: 12px;
     text-align: right;
     font-size: 0.8rem;
-    color: var(--muted);
+    color: #e8412a;
 }
 
 /* image stays in view while the copy scrolls */
