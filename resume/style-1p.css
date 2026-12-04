@@ -32,3 +32,6 @@ h2 { margin-bottom: 8px; }
 .info { break-inside: avoid; }
 /* certificates share the languages row */
 .info .also i { margin: 0 9px 0 28px; font-style: normal; color: var(--muted); }
+
+/* section accent: whole-pixel height, so PDF viewers render every bar the same thickness */
+section::before { height: 2px; }

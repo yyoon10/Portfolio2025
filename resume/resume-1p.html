@@ -148,6 +148,9 @@ h2 { margin-bottom: 8px; }
 .info { break-inside: avoid; }
 /* certificates share the languages row */
 .info .also i { margin: 0 9px 0 28px; font-style: normal; color: var(--muted); }
+
+/* section accent: whole-pixel height, so PDF viewers render every bar the same thickness */
+section::before { height: 2px; }
 </style></head><body>
 <!-- One-page résumé content. Edit here (look: resume/style.css + resume/style-1p.css), then run resume/build.sh. -->
 <header>
@@ -188,7 +191,7 @@ h2 { margin-bottom: 8px; }
             <h4>Equity Factor Research &amp; Backtesting <span>&middot; Mar &ndash; May 2026</span></h4>
             <ul>
                 <li><i>Context</i><span>An equity fund needed a systematic approach to testing investment hypotheses across 25 years of KOSPI and KOSDAQ data</span></li>
-                <li><i>Action</i><span>Built a research framework integrating <b>300M rows</b> of market and financial data; validated factors through quintile backtests, beta-neutral long&ndash;short returns, and information coefficients</span></li>
+                <li><i>Action</i><span>Built a research framework integrating <b>300M records</b> of market and financial data; validated factors through quintile backtests, beta-neutral long&ndash;short returns, and information coefficients</span></li>
                 <li><i>Impact</i><span>Reduced backtesting runtime by <b>80%</b>, accelerating investment research and rebalancing analysis; identified a top-performing factor group with a 22.1% annualized backtested return</span></li>
             </ul>
             <p class="stack"><span>Python</span><span>MySQL</span><span>GCP</span></p>
