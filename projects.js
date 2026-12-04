@@ -211,7 +211,7 @@ window.PROJECTS = [
         "links": [
             {
                 "label": "GitHub",
-                "href": "https://github.com/sy00nn/San_Jae_Mate"
+                "href": "https://github.com/yyoon10/San_Jae_Mate"
             },
             {
                 "label": "Report",
@@ -323,7 +323,7 @@ window.PROJECTS = [
         "links": [
             {
                 "label": "GitHub",
-                "href": "https://github.com/sy00nn/HAI_AnomalyDetection"
+                "href": "https://github.com/yyoon10/HAI_AnomalyDetection"
             }
         ],
         "tags": [
@@ -358,7 +358,7 @@ window.PROJECTS = [
         "links": [
             {
                 "label": "GitHub",
-                "href": "https://github.com/sy00nn/NLP_Review"
+                "href": "https://github.com/yyoon10/NLP_Review"
             }
         ],
         "tags": [
